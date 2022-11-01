@@ -1,0 +1,1 @@
+## QCOW2: Qemu Copy On Right v2
