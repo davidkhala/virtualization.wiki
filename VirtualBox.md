@@ -6,9 +6,11 @@ Prerequisite
 1. Create key pair locally and upload it to OCI, as your user API signing key
 2. Tweak your VBox Cloud Profile carefully
 3. Test the connection
-4. DONE
 
+## Connect
+The connect is not a directly ssh connect. But a trouble-shooting `Console Connection` proxy attached to that instance
 
+You still need to "Copy Command (serial) for Unix" and run it outside
 
 # Value
 Use your favorite VBox tool to provision and manage cloud native VM.
