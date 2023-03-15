@@ -1,4 +1,5 @@
 - `VBoxManage controlvm keyboardputscancode` allows you to send keystrokes to the virtual machine. This is particularly useful for virtual machines that are running headless.
+  - Refers to https://www.virtualbox.org/ticket/7633
 
 # OCI Integration
 Prerequisite
