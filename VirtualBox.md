@@ -23,3 +23,12 @@ You still need to "Copy Command (serial) for Unix" and run it outside
 
 Q: Export to OCI failed with VERR_CR_KEY_FORMAT_NOT_SUPPORTED
 - currently, VB can not use the API keys created using the OCI web ui. Convert or [create a new API key pair locally](https://docs.oracle.com/en-us/iaas/Content/API/Concepts/apisigningkey.htm), and upload it to OCI. Remember to edit VB configuration since the key fingerprint may change.
+
+# Network settings
+- Always set the first adapter to communicate with the host and the second adapter to connect to the Internet.
+- Host-only network新开一张网卡在宿主机，需要先在VM全局设置里面添加网卡，且在每个vm的netwokr adapter上指定对应的网卡
+
+Ref
+- http://xintq.net/2014/09/05/virtualbox/
+- https://www.tecmint.com/network-between-guest-vm-and-host-virtualbox/
+- https://www.cnblogs.com/york-hust/archive/2012/03/29/2422911.html
