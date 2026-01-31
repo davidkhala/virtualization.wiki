@@ -14,3 +14,8 @@ Dependency: VMware Workstation
 Pro
 - [download page](https://support.broadcom.com/group/ecx/productdownloads?subfamily=VMware%20Workstation%20Pro&freeDownloads=true)
 - It is always free now
+
+Keyboard binding
+- To direct input to this VM, click inside or press Ctrl+G
+- To return to your computer, press Ctrl + Alt
+To return to 
