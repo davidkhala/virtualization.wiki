@@ -9,7 +9,7 @@ The ESXi Hypervisor is free and does not include the (optional) vCenter Server. 
 
 Dependency: 
 - VMware Workstation Pro
-- On Windows Host, you need to disable Hyper-V
+- If it is Windows host, you need to disable Hyper-V
 
 
 # Workstation
