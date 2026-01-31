@@ -7,7 +7,9 @@ The ESXi Hypervisor is free and does not include the (optional) vCenter Server. 
 - An .iso file
 - [archived on OCI](https://cn9yc2hk0gzg.objectstorage.ap-singapore-1.oci.customer-oci.com/n/cn9yc2hk0gzg/b/install-binary/o/VMware-VMvisor-Installer-8.0U3e-24677879.x86_64.iso)
 
-Dependency: VMware Workstation
+Dependency: 
+- VMware Workstation Pro
+- On Windows Host, you need to disable Hyper-V
 
 
 # Workstation
@@ -18,4 +20,4 @@ Pro
 Keyboard binding
 - To direct input to this VM, click inside or press Ctrl+G
 - To return to your computer, press Ctrl + Alt
-To return to 
+
