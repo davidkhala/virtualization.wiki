@@ -11,5 +11,6 @@ Dependency: VMware Workstation
 
 
 # Workstation
-Free edition
+Pro
 - [download page](https://support.broadcom.com/group/ecx/productdownloads?subfamily=VMware%20Workstation%20Pro&freeDownloads=true)
+- It is always free now
